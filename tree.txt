@@ -3,5 +3,6 @@ The tree
 green
 big tree
 flowers
+apple
 water
 fresh air
